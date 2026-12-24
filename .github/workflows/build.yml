@@ -15,7 +15,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v5
         with:
           gradle-version: '8.7'
-      - run: mkdir -p app/src/main/res/drawable && cp logo.png app/src/main/res/drawable/logo.png
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v6
         with:
