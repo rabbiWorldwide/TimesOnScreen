@@ -116,7 +116,7 @@ public class TimerService extends AccessibilityService
 
         long minutes = total / 60000;
         view.setText(String.format(Locale.US, "%dh %02dm", minutes / 60, minutes % 60));
-
+view.setTextColor(minutes >= 150 ? Color.RED : Color.WHITE);
         PowerManager power = (PowerManager) getSystemService(POWER_SERVICE);
         KeyguardManager keyguard = (KeyguardManager) getSystemService(KEYGUARD_SERVICE);
         counting = power.isInteractive() && !keyguard.isKeyguardLocked();
